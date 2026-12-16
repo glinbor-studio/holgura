@@ -2,7 +2,7 @@
 
 Guía para quien mantiene el código. El README es solo para quien quiere conocer y descargar la app.
 
-[![CI](https://github.com/Glinbor10/holgura/actions/workflows/ci.yml/badge.svg)](https://github.com/Glinbor10/holgura/actions/workflows/ci.yml)
+[![CI](https://github.com/glinbor-studio/holgura/actions/workflows/ci.yml/badge.svg)](https://github.com/glinbor-studio/holgura/actions/workflows/ci.yml)
 
 ## Pila
 
