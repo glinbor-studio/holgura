@@ -110,7 +110,7 @@ Puede comprobarse con `apksigner verify --print-certs holgura-vX.Y.Z.apk`. La hu
 
 ## Estado del proyecto
 
-Versión 0.1, en fase de pruebas. Pueden existir errores. Los fallos detectados pueden comunicarse mediante las [incidencias](https://github.com/glinbor-studio/holgura/issues/new/choose), sin adjuntar datos personales ni copias de seguridad reales.
+Versión v0.2.1, en progreso y en fase de pruebas. Pueden existir errores. Los fallos detectados pueden comunicarse mediante las [incidencias](https://github.com/glinbor-studio/holgura/issues/new/choose), sin adjuntar datos personales ni copias de seguridad reales.
 
 ## Hoja de ruta
 
