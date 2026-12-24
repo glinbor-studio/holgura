@@ -5,7 +5,7 @@ móvil (SQLite), sin servidores. Licencia PolyForm Noncommercial 1.0.0.
 
 ## Estado a 27 de noviembre de 2026
 
-**Publicado:** el repo es público (`Glinbor10/holgura`), `main` está protegida (ver Git) y hay una release firmada
+**Publicado:** el repo es público (`glinbor-studio/holgura`), `main` está protegida (ver Git) y hay una release firmada
 `v0.1.0` con su APK. Los workflows `ci.yml` (PR) y `release.yml` (tag `v*` o a mano) se han ejecutado en GitHub.
 La clave de firma existe, está fuera del repo y sus 4 secretos están subidos. Cómo sacar una versión:
 [`docs/DESARROLLO.md`](docs/DESARROLLO.md).
@@ -116,7 +116,7 @@ Antes de dar algo por terminado: `npx tsc -b`, `npm test` y `npm run build` en v
 - Sin líneas de atribución a Claude ni a IA en commits ni en PR.
 - No mezcles cambios funcionales con reformateos masivos.
 
-## Issues y Pull Requests (repo público: `Glinbor10/holgura`)
+## Issues y Pull Requests (repo público: `glinbor-studio/holgura`)
 
 Rellena siempre la barra lateral de cada PR e issue, no solo el título y la descripción. Así el repo
 queda ordenado y se puede filtrar:
